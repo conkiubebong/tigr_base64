@@ -1,10 +1,7 @@
-# Smoke test for base64.tg - run with `tigr run smoke_test.tg` from this
-# directory, with TIGR_PATH pointed at tigr-bytesutil/ (see README.md),
-# before any consumer wires this in, and again after any edit to base64.tg.
+# Smoke test for the base64 module. Run from the repository root; hexcodec comes
+# from a tigr-bytesutil checkout next to this one:
 #
-# e.g. (PowerShell):
-#   $env:TIGR_PATH = "..\tigr-bytesutil"
-#   tigr run smoke_test.tg
+#   daomai run --path . --path ../tigr-bytesutil tests/smoke_test.tg
 #
 # NOTE: the six RFC 4648 vectors below are written as flat, non-looped
 # code (one block per vector) rather than iterating a list of (in, out)
@@ -20,7 +17,7 @@ ok = True
 
 def ascii_to_bytes(s: str) -> list[int]:
     """Test-only helper: ASCII str -> list[int], via `ord()` (not part of
-    base64.tg's real API - the RFC 4648 vectors below are all plain
+    the module's real API - the RFC 4648 vectors below are all plain
     ASCII, so this is simpler than round-tripping through hex)."""
     out: list[int] = []
     i = 0
@@ -32,7 +29,7 @@ def ascii_to_bytes(s: str) -> list[int]:
 
 # --- Empty input (ONO-SELFHOST-BASE64): b64_encode([]) == "" and
 # b64_decode("") == [] - the zero-length edge case the earlier pass
-# (2026-12-02) explicitly left unasserted (README.md "Known gaps"). ---
+# (2026-12-02) explicitly left unasserted. ---
 
 data_empty: list[int] = []
 if b64_encode(data_empty) != "":
