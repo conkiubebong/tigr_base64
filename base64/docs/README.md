@@ -1,4 +1,4 @@
-# tigr-base64 documentation
+# tigr_base64 documentation
 
 - [Encoding](encoding.md): the two alphabets, with and without padding.
 - [Decoding](decoding.md): strict decoders for untrusted input, and the lenient ones.
@@ -11,10 +11,10 @@ The tests are run on Windows x64 and Linux x64. Other targets, including Android
 
 ## Running the tests
 
-From the repository root. `smoke_test.tg` uses `hexcodec` from a checkout of `tigr-bytesutil` next to this one. `checked_decode.tg` compares against a corpus written by Go.
+From the repository root. `smoke_test.tg` uses `hexcodec` from a checkout of `tigr_bytesutil` next to this one. `checked_decode.tg` compares against a corpus written by Go.
 
 ```
-daomai run --path . --path ../tigr-bytesutil tests/smoke_test.tg
+daomai run --path . --path ../tigr_bytesutil tests/smoke_test.tg
 go run tests/go_reference.go reference.txt
 daomai run --path . tests/checked_decode.tg reference.txt
 ```

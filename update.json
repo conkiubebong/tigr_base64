@@ -1,5 +1,5 @@
 {
-  "name": "tigr-base64",
+  "name": "tigr_base64",
   "description": "Encode and decode Base64 and URL-safe Base64.",
   "latest": "v0.1.5",
   "versions": {

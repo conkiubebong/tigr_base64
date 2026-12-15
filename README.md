@@ -1,11 +1,11 @@
-# tigr-base64
+# tigr_base64
 
 RFC 4648 Base64 and Base64url encoding and decoding for Tigr, with strict and lenient decoders. Tested on Windows x64 and Linux x64.
 
 ## Install
 
 ```
-daomai install tigr-base64
+daomai install tigr_base64
 ```
 
 ## Quick start

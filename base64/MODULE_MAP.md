@@ -2,7 +2,7 @@
 
 ## Capabilities
 
-Distribution `tigr-base64` installs with `daomai install tigr-base64` and exposes `import base64`. Source owner `base64/__init__.tg` has no import dependencies. See the [documentation](docs/README.md).
+Distribution `tigr_base64` installs with `daomai install tigr_base64` and exposes `import base64`. Source owner `base64/__init__.tg` has no import dependencies. See the [documentation](docs/README.md).
 
 | Capability | Public API | Verified targets |
 | --- | --- | --- |
