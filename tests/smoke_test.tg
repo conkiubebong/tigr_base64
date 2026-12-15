@@ -1,7 +1,7 @@
 # Smoke test for the base64 module. Run from the repository root; hexcodec comes
-# from a tigr-bytesutil checkout next to this one:
+# from a tigr_bytesutil checkout next to this one:
 #
-#   daomai run --path . --path ../tigr-bytesutil tests/smoke_test.tg
+#   daomai run --path . --path ../tigr_bytesutil tests/smoke_test.tg
 #
 # NOTE: the six RFC 4648 vectors below are written as flat, non-looped
 # code (one block per vector) rather than iterating a list of (in, out)
@@ -112,7 +112,7 @@ if bytes_to_hex(back_foobar) != bytes_to_hex(data_foobar):
     ok = False
 
 # --- Binary (non-ASCII) round trip, via the hex-encoded-in-test-file
-# convention (gap #9 / tigr-bytesutil's established pattern) ---
+# convention (gap #9 / tigr_bytesutil's established pattern) ---
 
 bin_data = hex_to_bytes("00ff7f8001deadbeefc3a9")
 encoded = b64_encode(bin_data)

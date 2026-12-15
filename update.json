@@ -1,6 +1,10 @@
 {
   "name": "tigr_base64",
   "description": "Encode and decode Base64 and URL-safe Base64.",
+  "summary": "RFC 4648 Base64 and Base64url encoding and decoding with strict and lenient decoders.",
+  "domain": "encoding",
+  "use_when": "Encode or decode Base64 or URL-safe Base64 byte lists; for hexadecimal use tigr_bytesutil.",
+  "keywords": ["base64", "base64url", "rfc 4648", "encode", "decode", "url-safe"],
   "latest": "v0.2.0",
   "versions": {
     "v0.1.5": {
