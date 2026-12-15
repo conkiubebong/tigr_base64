@@ -4,8 +4,15 @@
   "summary": "RFC 4648 Base64 and Base64url encoding and decoding with strict and lenient decoders.",
   "domain": "encoding",
   "use_when": "Encode or decode Base64 or URL-safe Base64 byte lists; for hexadecimal use tigr_bytesutil.",
-  "keywords": ["base64", "base64url", "rfc 4648", "encode", "decode", "url-safe"],
-  "latest": "v0.2.0",
+  "keywords": [
+    "base64",
+    "base64url",
+    "rfc 4648",
+    "encode",
+    "decode",
+    "url-safe"
+  ],
+  "latest": "v0.2.1",
   "versions": {
     "v0.1.5": {
       "url": "https://github.com/conkiubebong/tigr-base64/releases/download/v0.1.5/tigr-base64-v0.1.5.zip",
@@ -15,6 +22,12 @@
     },
     "v0.2.0": {
       "url": "https://github.com/conkiubebong/tigr_base64/releases/download/v0.2.0/tigr_base64-v0.2.0.zip",
+      "sha256": "b2793ee5514e4dfa224521dd0207690b8934f8674720197245c272d990b795c1",
+      "date": "2026-12-15",
+      "dependencies": {}
+    },
+    "v0.2.1": {
+      "url": "https://github.com/conkiubebong/tigr_base64/releases/download/v0.2.1/tigr_base64-v0.2.1.zip",
       "sha256": "b2793ee5514e4dfa224521dd0207690b8934f8674720197245c272d990b795c1",
       "date": "2026-12-15",
       "dependencies": {}
