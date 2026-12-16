@@ -112,6 +112,21 @@ def b64_decode(s: str) -> list[int]:
     """Standard-alphabet Base64 decode. Lenient: see `_b64_decode_core`."""
     return _b64_decode_core(s, _STANDARD)
 
+
+def b64encode(data: list[int]) -> str:
+    """Python-compatible spelling for standard Base64 encoding.
+
+    Tigr callers should prefer :func:`b64_encode`; this alias keeps ports
+    that use ``base64.b64encode`` source-compatible without introducing a
+    Python runtime shim.
+    """
+    return b64_encode(data)
+
+
+def b64decode(s: str) -> list[int]:
+    """Python-compatible spelling for standard Base64 decoding."""
+    return b64_decode(s)
+
 def b64url_encode(data: list[int]) -> str:
     """URL-safe-alphabet Base64 encode, no padding (RFC 4648 §5)."""
     return _b64_encode_core(data, _URLSAFE, "")
