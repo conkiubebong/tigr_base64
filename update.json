@@ -12,7 +12,7 @@
     "decode",
     "url-safe"
   ],
-  "latest": "v0.2.1",
+  "latest": "v0.2.2",
   "versions": {
     "v0.1.5": {
       "url": "https://github.com/conkiubebong/tigr-base64/releases/download/v0.1.5/tigr-base64-v0.1.5.zip",
@@ -30,6 +30,12 @@
       "url": "https://github.com/conkiubebong/tigr_base64/releases/download/v0.2.1/tigr_base64-v0.2.1.zip",
       "sha256": "b2793ee5514e4dfa224521dd0207690b8934f8674720197245c272d990b795c1",
       "date": "2026-12-15",
+      "dependencies": {}
+    },
+    "v0.2.2": {
+      "url": "https://github.com/conkiubebong/tigr_base64/releases/download/v0.2.2/tigr_base64-v0.2.2.zip",
+      "sha256": "a3215d74865d33e1af24a610fa91f6956044a068fe5441611bed0457b87d1747",
+      "date": "2026-12-17",
       "dependencies": {}
     }
   },
