@@ -66,5 +66,24 @@ def test_reference(path: str) -> None:
     print("PASS 258 byte vectors match all four Go standard/URL padded/raw profiles")
 
 
+def test_large() -> None:
+    # About 1 MB with each tail length: a quadratic codec would stall here.
+    for size in [1048575, 1048576, 1048577]:
+        source: list[int] = [0] * size
+        for index in range(size):
+            source[index] = (31 * index + index // 256) % 256
+        text: str = b64_encode(source)
+        url: str = b64url_encode(source)
+        assert len(text) == (size + 2) // 3 * 4
+        assert len(url) == (size * 4 + 2) // 3
+        assert b64_decode(text) == source
+        assert b64url_decode(url) == source
+        _valid(b64_decode_checked(text), source)
+        _valid(b64url_decode_checked(url), source)
+        _invalid(b64_decode_checked("!" + text[1:]))
+    print("PASS 1 MB round trips for all three tail lengths")
+
+
 test_rejections()
+test_large()
 test_reference(sys.argv[len(sys.argv) - 1])

@@ -43,7 +43,12 @@ def _b64_encode_core(data: list[int], alphabet: str, pad: str) -> str:
         v1 = (b0 % 4) * 16 + b1 // 16
         v2 = (b1 % 16) * 4 + b2 // 64
         v3 = b2 % 64
-        out.append(alphabet[v0] + alphabet[v1] + alphabet[v2] + alphabet[v3])
+        # One append per character: joining the group first would allocate a
+        # temporary string for every concatenation.
+        out.append(alphabet[v0])
+        out.append(alphabet[v1])
+        out.append(alphabet[v2])
+        out.append(alphabet[v3])
         i = i + 3
     remaining = n - i
     if remaining == 1:
